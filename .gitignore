@@ -6,3 +6,4 @@ __pycache__/
 *.pem
 clab-*/
 *.log
+lab1-network-data/data/
